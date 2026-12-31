@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>휴가콕 · 2027 황금연휴·면세·환율 계산기</title>
-    <link>https://tripkok.pages.dev/</link>
+    <link>https://tripkok-kr.pages.dev/</link>
     <description>2027 공휴일 24일·휴일 119일·대체공휴일 7회 · 황금연휴 10일 · 면세 $800·자진신고 48,587원 vs 97,174원 vs 111,056원 · 주류 2L·$400 · 환율 1달러 1,334.80원 — 가이드 6편</description>
     <language>ko</language>
     <lastBuildDate>Thu, 31 Dec 2026 10:00:00 +0900</lastBuildDate>
-    <atom:link href="https://tripkok.pages.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://tripkok-kr.pages.dev/rss.xml" rel="self" type="application/rss+xml" />
     <generator>TripKok static site</generator>
     <item>
       <title>휴가콕 · 2027 황금연휴·면세·환율 계산기 홈</title>
-      <link>https://tripkok.pages.dev/</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/</guid>
+      <link>https://tripkok-kr.pages.dev/</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/</guid>
       <description>2027년 공휴일 24일(대체공휴일 7회)·공휴일 72일·휴일 119일·3일 이상 연휴 10회 달력, 황금연휴 6종 연차 계획, 휴대품 기본면세 $800 초과 세금, 주류·담배·향수 별도면세, 6개 통화 환율을 4개 탭으로 계산합니다. 입력값과 저장 기록은 브라우저에만 남습니다.</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>홈</category>
     </item>
     <item>
       <title>📅 연차·연휴 — 2027 공휴일 달력·황금연휴 6종·연차 계획</title>
-      <link>https://tripkok.pages.dev/</link>
+      <link>https://tripkok-kr.pages.dev/</link>
       <guid isPermaLink="false">tripkok:rss:leave</guid>
       <description>2027년 공휴일 24일(대체공휴일 7일: 설날 2/9·노동절 5/3·제헌절 7/19·광복절 8/16·개천절 10/4·한글날 10/11·성탄절 12/27). 공휴일 72일·주 5일제 휴일 119일·3일 이상 연휴 10회. 황금연휴 6종(설날 9일·5월 5일·부처님오신날 4일·추석 9일·10월 10일·연말 9일)에 연차 15일을 쓰면 46일. [📅 연차·연휴] 탭에서 담아 보세요.</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
@@ -26,7 +26,7 @@
     </item>
     <item>
       <title>🧳 면세 계산 — 기본면세 $800 초과 세금·자진신고 30% 감면</title>
-      <link>https://tripkok.pages.dev/</link>
+      <link>https://tripkok-kr.pages.dev/</link>
       <guid isPermaLink="false">tripkok:rss:duty</guid>
       <description>1인 미화 $800까지 기본면세(동반 가족 합산 없음). $800 초과액에 간이세율 20% → $1,060이면 초과 $260·산출세액 69,410원 → 자진신고 30% 감면 20,823원 → 48,587원, 미신고 40% 97,174원, 반복 60% 111,056원. 품목 통화(USD·JPY·EUR·GBP·THB·VND·KRW) 환산 합산과 계산 과정 8단계. [🧳 면세 계산] 탭에서 계산하세요.</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
@@ -34,7 +34,7 @@
     </item>
     <item>
       <title>주류·담배·향수 별도면세 — 주류 2L·$400, 담배 1종류, 향수 100ml</title>
-      <link>https://tripkok.pages.dev/</link>
+      <link>https://tripkok-kr.pages.dev/</link>
       <guid isPermaLink="false">tripkok:rss:limits</guid>
       <description>주류는 합계 2L 이하·총 $400 이하이면 병수와 관계없이 면세(2025.3.21 병수 제한 폐지), 하나라도 넘으면 그 주류는 공제 없이 전체 과세. 담배는 궐련 200개비·엽궐련 50개비·전자담배(궐련형 200개비 또는 니코틴용액 20ml) 중 1종류만, 향수 100ml 이하, 만 19세 이상만. [🧳 면세 계산] 탭의 별도면세 판정에서 확인하세요.</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
@@ -42,7 +42,7 @@
     </item>
     <item>
       <title>💱 환율 계산 — 1달러 1,334.80원·6개 통화 양방향 환산</title>
-      <link>https://tripkok.pages.dev/</link>
+      <link>https://tripkok-kr.pages.dev/</link>
       <guid isPermaLink="false">tripkok:rss:fx</guid>
       <description>참고 환율(2026-12-31 매매기준율): 1달러 1,334.80원, 100엔 821.87원, 1유로 1,414.55원, 1파운드 1,683.36원, 1바트 39.08원, 100동 5.08원. 100달러=133,480원, 기본면세 $800=1,067,840원, 주류 $400=533,920원. 환율을 직접 고쳐 저장할 수 있고 $800·$400 면세 기준 환산표와 쇼핑 비교표가 있습니다. [💱 환율 계산] 탭에서 시작하세요.</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
@@ -50,48 +50,48 @@
     </item>
     <item>
       <title>2027년 공휴일 달력 — 공휴일 72일·휴일 119일·대체공휴일 7회 총정리</title>
-      <link>https://tripkok.pages.dev/guide/2027-holiday-calendar-72-days.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/2027-holiday-calendar-72-days.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/2027-holiday-calendar-72-days.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/2027-holiday-calendar-72-days.html</guid>
       <description>2027년 공휴일 24일(대체공휴일 7회) · 공휴일 72일 · 주 5일제 휴일 119일 · 3일 이상 연휴 10회 · 월별 공휴일 수와 24일 전체 달력, 대체공휴일 7회 표. 2027년 공휴일은 24일(대체공휴일 7회 포함)입니다. 우주항공청 「2027년 월력요항」 기준으로 공휴일 72일(일요일 포함), 주 5일제 휴일 119일(토·일·공휴일 합집합), 3일 이상 연휴 10회를 정리했습니다. 1월 1일·2월 4일·5월 4일·10월 4일처럼 달마다 다른 공휴일 수, 24일 전체 날짜와 요일, 대체공휴일 7회의 원 공휴일과 대…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>2027년 황금연휴 6종 — 설날·추석 9일, 10월은 최장 10일</title>
-      <link>https://tripkok.pages.dev/guide/2027-golden-holidays-leave-plan.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/2027-golden-holidays-leave-plan.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/2027-golden-holidays-leave-plan.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/2027-golden-holidays-leave-plan.html</guid>
       <description>2027 황금연휴 6종 — 설날 9일(연차 3일)·5월 5일(1일)·부처님오신날 4일(1일)·추석 9일(2일)·10월 10일(4일)·연말 9일(4일). 연차 15일로 46일, 일정별 구성과 조합 예시. 2027년에는 연차를 얹으면 4~10일짜리 황금연휴가 6번 옵니다. 설날 2/6~2/14 9일(연차 3일 2/10~2/12), 5월 5/1~5/5 5일(연차 1일 5/4), 부처님오신날 5/13~5/16 4일(연차 1일 5/14), 추석 9/11~9/19 9일(연차 2일 9/13·9/17), 10월 10/2~10/11 10일(연…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>2027년 노동절·제헌절 대체공휴일, 그리고 현충일만 대체공휴일이 없는 이유</title>
-      <link>https://tripkok.pages.dev/guide/2027-labor-day-constitution-day-substitute-holiday.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/2027-labor-day-constitution-day-substitute-holiday.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/2027-labor-day-constitution-day-substitute-holiday.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/2027-labor-day-constitution-day-substitute-holiday.html</guid>
       <description>2027년 대체공휴일 7회 — 노동절 5/1(토)→5/3(월), 제헌절 7/17(토)→7/19(월), 설날·광복절·개천절·한글날·성탄절. 같은 일요일인 현충일 6/6에 대체공휴일이 없는 이유와 주말과 겹친 공휴일 9개. 2027년 대체공휴일은 모두 7회입니다. 노동절(5/1 토)→5/3(월), 제헌절(7/17 토)→7/19(월), 설날(2/7 일)→2/9(화), 광복절(8/15 일)→8/16(월), 개천절(10/3 일)→10/4(월), 한글날(10/9 토)→10/11(월), 성탄절(12/25 토)→12/27(월). 같은 일요일…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>해외여행자 휴대품 면세 한도 $800 — 초과 세금 계산법</title>
-      <link>https://tripkok.pages.dev/guide/korea-customs-duty-free-800-excess-tax.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/korea-customs-duty-free-800-excess-tax.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/korea-customs-duty-free-800-excess-tax.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/korea-customs-duty-free-800-excess-tax.html</guid>
       <description>휴대품 기본면세 $800(1인)·간이세율 20%·자진신고 30% 감면(최대 20만 원). $1,060 → 초과 $260 → 산출세액 69,410원 → 자진신고 48,587원, $1,000 37,374원, $1,200 74,749원, $3,800 600,880원, 통화 환산 합산. 해외(국내 면세점 포함)에서 산 휴대품은 1인 미화 $800까지 기본면세이고 동반 가족과 합산하지 않습니다. $800을 넘으면 초과액에 간이세율 20%를 적용해 산출세액을 구한 뒤(예: $1,060 → 초과 $260 → 산출세액 69,410원), 세관…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>주류·담배·향수 별도면세 총정리 — 주류 2L·$400, 담배 1종류, 향수 100ml</title>
-      <link>https://tripkok.pages.dev/guide/liquor-tobacco-perfume-duty-free-limits.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/liquor-tobacco-perfume-duty-free-limits.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/liquor-tobacco-perfume-duty-free-limits.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/liquor-tobacco-perfume-duty-free-limits.html</guid>
       <description>주류 합계 2L·총 $400(2025.3.21 병수 제한 폐지, 넘으면 그 주류 전체 과세) · 담배 궐련 200개비·엽궐련 50개비·전자담배 200개비 또는 니코틴용액 20ml 중 1종류 · 향수 100ml · 만 19세 이상. 주류·담배·향수는 기본면세 $800과 별도로 한도까지 면세됩니다. 주류는 합계 2L 이하·총 $400 이하이면 병수와 관계없이 면세(2025.3.21 병수 제한 폐지)이고 용량이나 가격 중 하나라도 넘으면 그 주류는 공제 없이 전체가 과세됩니다. 담배는 궐련 200개비·엽궐련 50개비·전자담배(궐련형…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>
     </item>
     <item>
       <title>세관 자진신고 30% 감면(최대 20만 원) vs 미신고 가산세 40%·60%</title>
-      <link>https://tripkok.pages.dev/guide/customs-voluntary-declaration-30-vs-penalty-40-60.html</link>
-      <guid isPermaLink="true">https://tripkok.pages.dev/guide/customs-voluntary-declaration-30-vs-penalty-40-60.html</guid>
+      <link>https://tripkok-kr.pages.dev/guide/customs-voluntary-declaration-30-vs-penalty-40-60.html</link>
+      <guid isPermaLink="true">https://tripkok-kr.pages.dev/guide/customs-voluntary-declaration-30-vs-penalty-40-60.html</guid>
       <description>자진신고 30% 감면(최대 20만 원) vs 미신고 가산세 40%·반복 60%. $1,060 48,587 vs 97,174 vs 111,056원, $1,000 37,374원, $1,200 74,749원, $3,800 한도 적용 600,880원, 한도 시작 지점 약 $3,297. 휴대품 세금은 세관에 자진신고하면 산출세액의 30%(최대 200,000원)를 감면받습니다. $1,060이면 산출세액 69,410원 → 감면 20,823원 → 48,587원. 미신고로 적발되면 가산세 40%가 붙어 97,174원, 입국일 기준 2년 안에…</description>
       <pubDate>Thu, 31 Dec 2026 10:00:00 +0900</pubDate>
       <category>가이드</category>

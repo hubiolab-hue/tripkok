@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://tripkok.pages.dev/sitemap.xml
+Sitemap: https://tripkok-kr.pages.dev/sitemap.xml

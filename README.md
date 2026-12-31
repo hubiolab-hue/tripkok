@@ -5,12 +5,12 @@
 
 - 사이트명: **휴가콕 · 2027 황금연휴·면세·환율 계산기**
 - 한 줄 소개: 2027 공휴일 24일(대체공휴일 7회)·공휴일 72일·휴일 119일·3일 이상 연휴 10회 · 황금연휴 6종(설날 9일·추석 9일·10월 10일) · 휴대품 기본면세 $800·간이세율 20%·자진신고 48,587원 vs 97,174원 vs 111,056원 · 주류 2L·$400·담배 1종류·향수 100ml · 환율 1달러 1,334.80원
-- 배포 주소: `https://tripkok.pages.dev/` (Cloudflare Pages 프로젝트명 `tripkok`)
+- 배포 주소: `https://tripkok-kr.pages.dev/` (Cloudflare Pages 프로젝트명 `tripkok-kr`)
 - GitHub 저장소: `https://github.com/hubiolab-hue/tripkok` (Public · 저장소 루트가 배포 파일)
 - 빌드 스크립트: `work/tripkok-web-build/build.py` (+ `sites_tripkok.py`, `content_tripkok.py`, `trips_g12.py`, `trips_g34.py`, `trips_g56.py`, `refcalc.py`, `og.html`, `render_og.py`, `verify_local.py`)
 
 ```bash
-python3 work/tripkok-web-build/build.py https://tripkok.pages.dev
+python3 work/tripkok-web-build/build.py https://tripkok-kr.pages.dev
 LD_LIBRARY_PATH=/workspace/.tmp/sysroot/usr/lib/x86_64-linux-gnu python3 work/tripkok-web-build/render_og.py
 LD_LIBRARY_PATH=/workspace/.tmp/sysroot/usr/lib/x86_64-linux-gnu python3 work/tripkok-web-build/verify_local.py
 ```
