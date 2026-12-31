@@ -1,0 +1,7 @@
+# Cloudflare Pages — canonical(.html) 주소를 그대로 200으로 서빙 (기본 .html → 확장자 없는 주소 308 리다이렉트 방지)
+/guide/2027-holiday-calendar-72-days.html /guide/2027-holiday-calendar-72-days 200
+/guide/2027-golden-holidays-leave-plan.html /guide/2027-golden-holidays-leave-plan 200
+/guide/2027-labor-day-constitution-day-substitute-holiday.html /guide/2027-labor-day-constitution-day-substitute-holiday 200
+/guide/korea-customs-duty-free-800-excess-tax.html /guide/korea-customs-duty-free-800-excess-tax 200
+/guide/liquor-tobacco-perfume-duty-free-limits.html /guide/liquor-tobacco-perfume-duty-free-limits 200
+/guide/customs-voluntary-declaration-30-vs-penalty-40-60.html /guide/customs-voluntary-declaration-30-vs-penalty-40-60 200
